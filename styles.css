@@ -1,0 +1,101 @@
+* {box-sizing:border-box;}
+
+body
+{
+    font-family:system-ui, sans-serif;
+    background:#f1f5f9;
+    color:#1e293b;
+    max-width:800px;
+    margin:40px;
+    padding:0 16px;
+}
+
+h1
+{
+    margin-bottom: 4px;
+}
+
+p
+{
+    color: #64748b;
+}
+
+section
+{
+    background:white;
+    border: 1px solid #e2e8f0;
+    border-radius:16px;
+    padding:24px;
+    margin-bottom:16px;
+}
+
+h2
+{
+    font-size:20px;
+    margin-top:0;
+}
+
+input 
+{
+    flex: 1;
+    min-width:120px;
+    padding:10px 12px;
+    border:1px solid #cbd5e1;
+    border-radius:8px;
+    font:inherit;
+}
+
+button 
+{
+    background: #2563eb;
+    color:white;
+    border:0;
+    border-radius:8px;
+    padding:10px 14px;
+    font:inherit;
+    cursor:pointer;
+}
+button:hover 
+{
+    background: #1d4ed8;
+}
+
+.form 
+{
+    display:flex;
+    gap: 8px;
+    flex-wrap:wrap;
+}
+.sil 
+{
+    background:#fee2e2;
+    color:#b91c1c;
+}
+.sil:hover
+{
+    background:#fecaca;
+}
+li 
+{
+    padding:8px 0;
+    border-bottom:1px solid #e2e8f0;
+}
+li button 
+{
+    margin-left:12px;
+}
+
+.ogrenciTablo {
+    padding: 10px;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px; 
+    text-align: left; 
+}
+
+th {
+    background-color: #f4f4f4; 
+}
