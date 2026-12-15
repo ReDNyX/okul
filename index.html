@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DOM Uygulamaları</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <h1>DOM Uygulamaları</h1>
+    <p>JavaScript ile liste ve tablo yönetimi</p>
+    <section>
+        <h2>01 - Alışveriş Listesi</h2>
+        <!--UL Elemanları-->
+        <div class="form">
+            <input id="urun" placeholder="Ürün Adı" aria-label="Ürün Adı"/>
+            <button type="button" id="urunEkle">Ekle</button>
+        </div>
+        <ul id="alisveris">
+            <li>Bilgisayar <button class="sil">Sil</button> </li>
+            <li>Klavye <button class="sil">Sil</button> </li>
+        </ul>
+    </section>
+
+    <section>
+        <div class="form">
+            <h2>02 - Görev Listesi</h2>
+            <!--OL Elemanları-->
+            <input id="gorev" placeholder="Görev Adı" aria-label="Görev Adı" />
+            <button type="button" id="gorevEkle">Ekle</button>
+        </div>
+        <ol id="gorevler">
+            <li>HTML <button class="sil">Sil</button></li>
+            <li>CSS <button class="sil">Sil</button></li>
+            <li>JavaScript <button class="sil">Sil</button></li>
+        </ol>
+    </section>
+
+    <section>
+
+        <h2>03 - Öğrenci Tablosu</h2>
+        <h4>Ogrenci Numarasını Girin</h4>
+        <input id="ogrenciTabloInputNo" type="number" />
+        <br />
+        <h4>Ogrenci İsmini Girin</h4>
+        <input id="ogrenciTabloInputIsim" />
+        <br />
+        <h4>Ogrenci Notunu Girin</h4>
+        <input id="ogrenciTabloInputNot" type="number" />
+        <br /> <br />
+        <button id="TabloListe" onclick="tablo()" type="button">Tabloya Ekle</button>
+        <br /> <br />
+        <!--Table elemanları-->
+        <div class="form">
+            <table id="ogrenciTablosu" border="1" class="ogrenciTablo">
+                <thead>
+                    <tr>
+                        <th>Ögrenci No</th>
+                        <th>Ad - Soyad</th>
+                        <th>Not</th>
+                        <th>İşlem</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2613515058</td>
+                        <td>Ramazan Kansu</td>
+                        <td>89</td>
+                        <td>Geçti</td>
+                        <td> <button type="button" class="sil">Sil</button></td>
+                    </tr>
+                    <tr>
+                        <td>2613515057</td>
+                        <td>Muhammed Reşo</td>
+                        <td>89</td>
+                        <td>Geçti</td>
+                        <td> <button type="button" class="sil">Sil</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
